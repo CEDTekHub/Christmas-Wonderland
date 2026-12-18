@@ -1,0 +1,64 @@
+/* Customize + About panels (EduSPARK Christmas Adventure, created by CedTEKHub) */
+#cz{position:fixed;inset:0;z-index:2000;display:grid;place-items:center;padding:2vmin;background:#01112899;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);font-size:16px;color:#fff;animation:czIn .25s ease}
+@keyframes czIn{from{opacity:0}}
+.cz-card{width:min(1180px,96vw);height:min(860px,94vh);display:flex;flex-direction:column;border-radius:28px;overflow:hidden;background:linear-gradient(145deg,#1a3f7ae6,#06183af2);border:1.5px solid #ffffff4d;box-shadow:0 20px 60px #00102aaa,inset 0 1px 0 #ffffff55}
+#cz.about .cz-card{width:min(640px,94vw);height:auto;max-height:94vh}
+.cz-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 24px 12px}
+.cz-head h2{margin:0;font-size:clamp(20px,2.4vw,28px);color:#fff1ca}
+#cz button,#cz select,#cz input{font:inherit;font-size:15px}
+#cz button{cursor:pointer;color:#fff;background:#ffffff1f;border:1.5px solid #ffffff59;border-radius:16px;padding:8px 14px;box-shadow:inset 0 1px 0 #ffffff40;transition:filter .15s,transform .1s}
+#cz button:hover{filter:brightness(1.2)}#cz button:active{transform:scale(.97)}
+#cz button:focus-visible,#cz select:focus-visible,#cz input:focus-visible{outline:3px solid #ffda82;outline-offset:2px}
+#cz .cz-x{width:44px;height:44px;padding:0;border-radius:50%;font-size:26px;line-height:1}
+#cz .cz-gold,#cz [aria-selected=true]{background:linear-gradient(#ffe8a6,#f0b03c);color:#4a2208;border-color:#fff4c4}
+#cz .cz-danger{background:#9c243259;border-color:#ff9a9a80}
+.cz-tabs{display:flex;gap:8px;padding:0 24px 12px;border-bottom:1px solid #ffffff26}
+.cz-tabs button{padding:10px 20px!important;font-size:17px!important}
+.cz-body{flex:1;overflow:auto;padding:16px 24px 24px}
+.cz-bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:10px}
+#cz span{position:static;inset:auto;height:auto;padding:0;border:0;border-radius:0;background:none;display:inline;font-size:inherit;letter-spacing:normal;text-shadow:none;color:inherit}
+#cz .cz-sp{display:block;flex:1}
+#cz select,#cz input[type=search]{color:#102648;background:#fffaf0;border:1.5px solid #c7a05f;border-radius:14px;padding:8px 12px;user-select:text}
+#cz input[type=search]{min-width:220px}
+.cz-note{margin:6px 0 14px;font-size:14px;line-height:1.45;color:#dfe9ff}
+.cz-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px}
+.cz-item{margin:0;display:flex;flex-direction:column;border-radius:16px;overflow:hidden;background:#ffffff14;border:1.5px solid #ffffff33}
+.cz-item.custom{border-color:#ffd76f;box-shadow:0 0 0 2px #ffd76f55}
+.cz-th{height:120px;display:grid;place-items:center;padding:6px;background:repeating-conic-gradient(#ffffff10 0 25%,#ffffff05 0 50%) 0 0/20px 20px}
+.cz-th img{max-width:100%;max-height:100%;object-fit:contain}
+.cz-item figcaption{display:flex;flex-direction:column;gap:2px;padding:8px 10px 4px;font-size:14px;min-width:0}
+.cz-item figcaption b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#fff1ca}
+.cz-item small{font-size:12px;color:#c9d6f0}
+.cz-item .cz-path{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;opacity:.7;user-select:all}
+.cz-item.custom .cz-dim{color:#ffd76f}
+.cz-acts{display:flex;gap:6px;padding:6px 10px 10px;margin-top:auto}
+.cz-acts button{flex:1;padding:6px 8px!important;font-size:14px!important}
+.cz-vol,.cz-chk{display:flex;align-items:center;gap:8px;font-size:15px;padding:6px 10px;border-radius:14px;background:#ffffff14}
+.cz-vol input{width:120px;accent-color:#f0b03c}.cz-chk input{width:18px;height:18px;accent-color:#f0b03c}
+.cz-songs{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.cz-song{display:flex;align-items:center;gap:12px;padding:8px 12px;border-radius:16px;background:#ffffff14;border:1.5px solid #ffffff26}
+.cz-song.now{border-color:#ffd76f;background:#ffd76f26}
+#cz .cz-song .cz-sn{display:block;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:16px}
+.cz-song small{color:#c9d6f0;font-size:13px;white-space:nowrap}
+.cz-song .cz-pl{width:40px;height:40px;padding:0!important;border-radius:50%!important}
+.cz-empty{padding:30px;text-align:center;color:#dfe9ff;border:2px dashed #ffffff40;border-radius:16px}
+.cz-about{text-align:center;font-size:16px;line-height:1.5}
+.cz-about h3{margin:18px 0 4px;color:#ffd76f;font-size:18px}
+.cz-about p{margin:4px 0}
+.cz-about a{color:#ffe7a6}
+.cz-logo{width:min(320px,70%);height:auto;filter:drop-shadow(0 6px 10px #0008)}
+.cz-big{font-size:22px;color:#fff1ca}.cz-big b{color:#ffd76f}
+.cz-small{font-size:13px;color:#c9d6f0}
+.cz-links{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px}
+#cz-toast{position:fixed;left:50%;bottom:22px;z-index:2100;max-width:92vw;transform:translate(-50%,160%);padding:12px 24px;border-radius:24px;font-size:16px;color:#fff1ca;background:linear-gradient(145deg,#1a3f7ae6,#06183af2);border:1.5px solid #ffffff59;box-shadow:0 10px 28px #00102a88;transition:transform .4s cubic-bezier(.3,1.4,.5,1)}
+#cz-toast.show{transform:translate(-50%,0)}
+@media(prefers-reduced-motion:reduce){#cz{animation:none}}
+
+.cz-gform{display:grid;gap:12px;max-width:720px}
+.cz-glevel{display:grid;grid-template-columns:150px 1fr;align-items:center;gap:4px 14px;padding:12px 16px;border-radius:16px;background:#ffffff14;border:1.5px solid #ffffff26}
+#cz .cz-glevel .cz-gl{display:block;font-size:16px;color:#ffd76f}
+#cz .cz-glevel input{font-size:18px;color:#102648;background:#fffaf0;border:1.5px solid #c7a05f;border-radius:12px;padding:9px 12px;user-select:text}
+.cz-glevel small{grid-column:2;font-size:13px;color:#c9d6f0}
+.cz-h3{margin:22px 0 8px;font-size:17px;color:#fff1ca}
+.cz-presets{display:flex;flex-wrap:wrap;gap:8px}
+@media(max-width:600px){.cz-glevel{grid-template-columns:1fr}.cz-glevel small{grid-column:1}}
